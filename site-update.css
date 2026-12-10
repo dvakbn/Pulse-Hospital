@@ -1,0 +1,45 @@
+.hero .care-slide .care-institutional{background:#17365b url("assets/care.webp") center 39%/cover no-repeat}.hero .care-slide .care-institutional>*{display:none}@media(max-width:620px){.hero .care-slide .care-institutional{background-position:50% 37%}}@media(min-width:1024px){.header .head{min-height:84.3px}}@media(min-width:621px) and (max-width:1023px){.header .head{min-height:74.5px}}@media(max-width:620px){.header .head{min-height:66.6px}}.pulse-wa-float{position:fixed;right:max(24px,env(safe-area-inset-right));bottom:calc(24px + env(safe-area-inset-bottom));z-index:25;display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:#128c4a;color:white;box-shadow:0 7px 22px #163c393d;border:1px solid #ffffff80;animation:pulse-wa-hover 3.8s ease-in-out infinite;transition:background .2s,box-shadow .2s;text-decoration:none}.pulse-wa-float svg{width:33px;height:33px;fill:currentColor;display:block}.pulse-wa-float:hover,.pulse-wa-float:focus-visible{background:#0c733d;animation-play-state:paused;box-shadow:0 8px 26px #163c3950}@keyframes pulse-wa-hover{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}@media(max-width:1023px){.pulse-wa-float{right:max(18px,env(safe-area-inset-right));bottom:calc(83px + env(safe-area-inset-bottom));width:53px;height:53px}}@media(prefers-reduced-motion:reduce){.pulse-wa-float{animation:none}}
+.preview-status,.slideshow-control,.hero-controls{display:none!important}.portrait-sample{display:block;position:relative;width:100%;height:100%;overflow:hidden;border-radius:inherit}.portrait-sample img{width:100%;height:100%;object-fit:cover;object-position:center 28%}.doctor-actions>.btn:only-child{flex:1}
+/* Hospital photo: an uninterrupted, sharp image with clean editorial text panel. */
+.hero .hospital-slide{display:grid;grid-template-columns:minmax(0,57%) minmax(0,43%);grid-template-rows:100%;align-items:stretch;justify-content:stretch;background:#132d4b!important;overflow:hidden}
+.hero .hospital-slide::before,.hero .hospital-slide::after,.hero .hospital-slide .hospital-backdrop{display:none!important;filter:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;mask-image:none!important}
+.hero .hospital-slide>img{position:relative;inset:auto;grid-area:1/1;width:100%;height:100%;min-width:0;min-height:0;object-fit:contain;object-position:center;padding:0;background:#edf2f5;filter:none!important;z-index:1;transform:none!important;opacity:1!important}
+.hero .hospital-slide .slide-copy{grid-area:1/2;align-self:center;justify-self:stretch;width:auto;max-width:none;height:auto;margin:0;padding:clamp(24px,4vw,72px);background:transparent;color:#fff;text-align:left;align-items:flex-start;text-shadow:none;transform:none!important}
+.hero .hospital-slide .slide-copy h2{color:#fff;font-size:clamp(28px,3.4vw,48px);line-height:1.15;text-shadow:none}
+.hero .hospital-slide .slide-copy p{color:#eaf1f8;margin:12px 0 22px}
+.hero .hospital-slide .hero-actions{justify-content:flex-start}
+.hero .hospital-slide .slide-copy .btn{box-shadow:none}
+@media(max-width:620px){
+.hero .hospital-slide{grid-template-columns:100%;grid-template-rows:minmax(0,64%) minmax(0,36%);align-items:stretch}
+.hero .hospital-slide>img{grid-area:1/1}
+.hero .hospital-slide .slide-copy{grid-area:2/1;align-self:center;justify-self:stretch;align-items:center;text-align:center;padding:12px 16px}
+.hero .hospital-slide .slide-copy h2{font-size:clamp(22px,6vw,29px)}
+.hero .hospital-slide .slide-copy p{font-size:14px;line-height:1.35;margin:6px 0 12px}
+.hero .hospital-slide .hero-actions{justify-content:center}
+.hero .hospital-slide .slide-copy .btn{min-height:40px;padding:8px 18px}
+}
+/* Larger portraits, concise identity panels, and visible sample experience. */
+.home-doctor-scroll{grid-auto-columns:minmax(240px,calc((100% - 32px)/3))}
+.home-doctor .home-doctor-photo{height:clamp(220px,23vw,300px);background:#edf2f5}
+.home-doctor-photo .portrait-sample img{object-fit:cover;object-position:50% 28%}
+.home-doctor>div{padding:12px 14px;gap:5px;flex:0 0 auto}
+.home-doctor h3{font-size:19px;margin:0;line-height:1.2}
+.home-doctor p{font-size:14px;line-height:1.35;margin:0}
+.home-doctor-buttons{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:7px}
+.home-doctor-buttons .btn{min-height:40px;padding:9px 12px;font-size:13px}
+.doctor-experience{font-size:14px!important;color:#16346b!important;margin:5px 0!important;line-height:1.35}
+.doctor-experience strong{font-weight:700}
+.doctor-experience span{font-size:11px;color:#657383}
+.doctor{padding:16px;gap:13px}
+.doctor .doc-top{display:grid;grid-template-columns:clamp(124px,15vw,168px) minmax(0,1fr);gap:16px;align-items:center}
+.doctor .doc-top .portrait{width:100%;height:auto;aspect-ratio:4/5;border-radius:7px;overflow:hidden}
+.doctor .portrait-sample img{object-fit:cover;object-position:50% 25%}
+.doctor-summary h3{margin:0 0 5px;font-size:clamp(18px,2vw,22px)}
+.doctor-summary p{font-size:14px;line-height:1.4}
+.doctor-summary .doctor-qualification{font-size:13px;color:#596575}
+.doctor-description{font-size:14px;line-height:1.45;color:#47566a}
+.doctor-actions{gap:8px}
+.doctor-actions .doctor-profile-link{flex:0 0 auto}
+.profile-head .profile-portrait{width:168px;height:210px}
+@media(max-width:900px){.home-doctor-scroll{grid-auto-columns:minmax(235px,calc((100% - 16px)/2))}}
+@media(max-width:620px){.home-doctor-scroll{grid-auto-columns:minmax(235px,82%)}.home-doctor .home-doctor-photo{height:260px}.doctor{padding:13px;gap:11px}.doctor .doc-top{grid-template-columns:minmax(112px,40%) minmax(0,1fr);gap:12px}.doctor-summary h3{font-size:19px}.doctor-actions .btn{min-height:42px;font-size:13px;padding:9px 11px}.profile-head .profile-portrait{width:128px;height:160px}}
