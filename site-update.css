@@ -257,3 +257,13 @@ input::placeholder,textarea::placeholder{color:#76664d;opacity:1}
   .hero .hospital-slide .hero-actions{justify-content:center}
   .hero .hospital-slide .slide-copy .btn{min-height:44px;padding:9px 20px}
 }
+
+/* Verified institutional facts and neutral professional photo placeholders */
+.hospital-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 24px}
+.hospital-stats>div{padding:18px 10px;border:1px solid var(--line);border-radius:8px;background:var(--brand-navy);color:#f1dfb6;text-align:center;display:flex;flex-direction:column;gap:5px}
+.hospital-stats strong{font-size:clamp(26px,4vw,42px);line-height:1.1;font-weight:650;color:#d8b773}
+.hospital-stats span{font-size:13px;line-height:1.35}
+.portrait-neutral{background:var(--sand);color:var(--brand-gold-dark);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+.portrait-neutral small{font-size:12px;color:var(--brand-gold-dark)}
+.home-doctor .home-doctor-photo:has(.portrait-neutral){height:150px}
+@media(max-width:620px){.hospital-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.hospital-stats>div{padding:14px 8px}.top .top-emergency{display:inline-flex;white-space:nowrap}.top .top-actions{gap:6px}.top .top-actions>a:last-child{display:none}}
